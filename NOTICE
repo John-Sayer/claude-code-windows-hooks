@@ -1,0 +1,23 @@
+claude-code-windows-hooks
+Copyright 2026 John-Sayer
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party components and services:
+
+- Claude Code: proprietary software by Anthropic. Not included. This project
+  is an independent set of hooks that reads and writes the hook protocol
+  documented by Anthropic; it is not affiliated with or endorsed by Anthropic.
+- Python: PSF License. The hooks use only the Python standard library and are
+  not bundled with a Python runtime.
+- Git: GPLv2. Required only by snapshot.py. Git is installed separately and is
+  not included in this repository.
+- Optional model backend for auto_title.py: any Python module or any
+  OpenAI-compatible HTTP service that the user configures. No model, SDK,
+  endpoint or API key is included.
+
+No third-party source code is vendored in this repository. The LICENSE file
+was copied from the Apache License 2.0 text and is unchanged.
+
+The names of the copyright holders may not be used to endorse or promote
+products derived from this software without specific prior written permission.

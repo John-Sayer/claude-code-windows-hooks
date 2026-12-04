@@ -1,0 +1,29 @@
+# Runtime output (logs are local; never commit them)
+logs/
+ops-log/
+snapshots/
+*.log
+
+# Local configuration and secrets
+settings.json
+config.local.json
+*.local.json
+*.local.txt
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
